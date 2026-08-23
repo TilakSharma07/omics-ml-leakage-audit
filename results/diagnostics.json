@@ -1,0 +1,9 @@
+{
+  "cohort_discriminability_auc": 1.0,
+  "external_auc": 0.5956913435174305,
+  "permutation_q025": 0.45334704269486875,
+  "permutation_q975": 0.5439110849980414,
+  "n_permutations": 200,
+  "train_cohort": "GSE10072",
+  "external_cohort": "GSE31210"
+}

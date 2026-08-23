@@ -1,0 +1,98 @@
+{
+  "tissue": {
+    "task": {
+      "task": "tissue",
+      "cohort": "GSE10072",
+      "n_samples": 107,
+      "n_positive": 58,
+      "n_negative": 49,
+      "n_features": 22277,
+      "n_patients": 74,
+      "n_paired_patients": 33,
+      "positive": "tumour",
+      "negative": "normal"
+    },
+    "external_cohort": {
+      "task": "tissue",
+      "cohort": "GSE18842",
+      "n_samples": 91,
+      "n_positive": 46,
+      "n_negative": 45,
+      "n_features": 22277,
+      "n_patients": 44,
+      "n_paired_patients": 44,
+      "positive": "tumour",
+      "negative": "normal"
+    },
+    "external": {
+      "auc": 0.9995169082125603,
+      "n_train": 107,
+      "n_test": 91,
+      "n_features": 100
+    }
+  },
+  "smoking": {
+    "task": {
+      "task": "smoking",
+      "cohort": "GSE10072",
+      "n_samples": 58,
+      "n_positive": 42,
+      "n_negative": 16,
+      "n_features": 22277,
+      "n_patients": 58,
+      "n_paired_patients": 0,
+      "positive": "ever-smoker",
+      "negative": "never-smoker"
+    },
+    "external_cohort": {
+      "task": "smoking",
+      "cohort": "GSE31210",
+      "n_samples": 226,
+      "n_positive": 111,
+      "n_negative": 115,
+      "n_features": 22277,
+      "n_patients": 226,
+      "n_paired_patients": 0,
+      "positive": "ever-smoker",
+      "negative": "never-smoker"
+    },
+    "external": {
+      "auc": 0.5956913435174305,
+      "n_train": 58,
+      "n_test": 226,
+      "n_features": 100
+    }
+  },
+  "smoking_paired": {
+    "task": {
+      "task": "smoking",
+      "cohort": "GSE10072",
+      "n_samples": 107,
+      "n_positive": 76,
+      "n_negative": 31,
+      "n_features": 22277,
+      "n_patients": 74,
+      "n_paired_patients": 33,
+      "positive": "ever-smoker",
+      "negative": "never-smoker"
+    },
+    "external_cohort": {
+      "task": "smoking",
+      "cohort": "GSE31210",
+      "n_samples": 246,
+      "n_positive": 123,
+      "n_negative": 123,
+      "n_features": 22277,
+      "n_patients": 246,
+      "n_paired_patients": 0,
+      "positive": "ever-smoker",
+      "negative": "never-smoker"
+    },
+    "external": {
+      "auc": 0.5203252032520325,
+      "n_train": 107,
+      "n_test": 246,
+      "n_features": 100
+    }
+  }
+}

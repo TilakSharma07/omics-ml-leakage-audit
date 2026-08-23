@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+.venv/
+
+# The three series matrices are ~90 MB and are reproducible from GEO by
+# scripts/download_cohorts.py. The provenance log is tracked: it records the
+# byte count for each file, so a future download can be checked against what
+# this analysis actually ran on.
+data/raw/*.txt.gz
+data/raw/*.part
+!data/raw/download_provenance.log
